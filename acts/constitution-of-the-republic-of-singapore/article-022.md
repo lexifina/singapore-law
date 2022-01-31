@@ -15,7 +15,9 @@ Notwithstanding any other provision of this Constitution, the President, acting 
 
 (f) the Chairman and members of the Public Service Commission, and the members of a personnel board established under Article 110D to exercise any power over Division I officers;
 
-(fa) a member of the Legal Service Commission, other than an ex-officio member referred to in Article 111(2)(a), (b) or (c), and the members of a personnel board established under Article 111AA;
+(fa) a member of the Judicial Service Commission (other than the President and the Vice-President of that Commission) and a member of a personnel board established under Article 111I;
+
+(fb) a member of the Legal Service Commission (other than the President and the Vice-President of that Commission) and a member of a personnel board established under Article 111Q;
 
 (g) the Chief Valuer;
 
