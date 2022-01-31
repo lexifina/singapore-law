@@ -7,7 +7,15 @@ Part: PART 11 FINANCIAL PROVISIONS
 
 (2) The Prime Minister shall, before tendering any advice under clause (1), consult the Chairman of the Public Service Commission.
 
-(3) It shall be the duty of the Auditor-General to audit and report on the accounts of all departments and offices of the Government, the Public Service Commission, the Legal Service Commission, the Supreme Court, all subordinate courts and Parliament.
+(3) It is the duty of the Auditor-General to audit and report on the accounts of —
+
+(a) all departments and offices of the Government;
+
+(b) Parliament;
+
+(c) the Supreme Court and all subordinate courts; and
+
+(d) the Public Service Commission, the Judicial Service Commission and the Legal Service Commission.
 
 (4) The Auditor-General shall perform such other duties and exercise such other powers in relation to the accounts of the Government and accounts of other public authorities and other bodies administering public funds as may be prescribed by or under any written law.
 

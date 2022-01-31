@@ -21,6 +21,8 @@ Part: PART 1 PRELIMINARY
 
 “high judicial office” means the office of the Chief Justice, a Justice of the Court of Appeal, a Judge of the Appellate Division, a Judge of the High Court, a Judicial Commissioner, a Senior Judge or an International Judge, and “person holding high judicial office” has a corresponding meaning;
 
+“Judicial Service Commission” means the Judicial Service Commission constituted under this Constitution;
+
 “law” includes written law and any legislation of the United Kingdom or other enactment or instrument whatsoever which is in operation in Singapore and the common law in so far as it is in operation in Singapore and any custom or usage having the force of law in Singapore;
 
 “Legal Service Commission” means the Legal Service Commission constituted under this Constitution;

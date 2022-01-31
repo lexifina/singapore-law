@@ -1,7 +1,8 @@
 # 112. Protection of pension rights
 Part: PART 9 THE PUBLIC SERVICE
+Chapter: Chapter 5 — Supplementary Provisions
 
-(1) The law applicable to any pension, gratuity or other like allowance (referred to in this Article as an award) granted to any public officer or to his widow, children, dependants or personal representatives shall be that in force on the relevant day or any later law not less favourable to the person concerned.
+(1) The law applicable to any award granted to any public officer or to his widow, children, dependants or personal representatives shall be that in force on the relevant day or any later law not less favourable to the person concerned.
 
 (2) For the purposes of this Article, the relevant day is —
 

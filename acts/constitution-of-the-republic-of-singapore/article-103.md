@@ -1,22 +1,39 @@
 # 103. Interpretation of this Part
 Part: PART 9 THE PUBLIC SERVICE
+Chapter: Chapter 1 — General provisions
 
-Except for the purposes of Articles 112, 114 and 115, and except where the context otherwise requires, in the interpretation of this Part —
+(1) Subject to clause (2), in this Part, unless the context otherwise requires —
 
-(a) “public service” does not include service otherwise than in a civil capacity;
+“appointed member” means —
 
-(b) “public office” does not include the following offices:
+(a) in Chapter 3 — a member of the Judicial Service Commission appointed under Article 111B(2)(c); and
 
-(i) the office of the Chief Justice;
+(b) in Chapter 4 — a member of the Legal Service Commission appointed under Article 111J(2)(c);
 
-(ii) the office of the Attorney-General;
+“award” means any pension, gratuity or other similar allowance;
 
-(iii) the office of Supreme Court Judge;
+“Commission” means —
 
-(iv) the office of member of the Public Service Commission or the Legal Service Commission;
+(a) in Chapter 2 — the Public Service Commission;
 
-(v) the office of any police officer below the rank of Inspector; or
+(b) in Chapter 3 — the Judicial Service Commission;
 
-(vi) any office the remuneration of the holder of which is calculated on a daily rate, and “public officer” shall be construed accordingly.
+(c) in Chapter 4 — the Legal Service Commission; and
 
-[38/2019]
+(d) in Chapter 5 — the Public Service Commission, the Judicial Service Commission or the Legal Service Commission;
+
+“public office” does not include the following offices, and “public officer” has a corresponding meaning:
+
+(a) any high judicial office;
+
+(b) the office of Attorney-General or Deputy Attorney-General;
+
+(c) the office of member of the Public Service Commission, the Judicial Service Commission or the Legal Service Commission;
+
+(d) the office of any police officer below the rank of Inspector;
+
+(e) any office the remuneration of the holder of which is calculated on a daily rate;
+
+“public service” does not include service otherwise than in a civil capacity.
+
+(2) The definitions of “public office”, “public officer” and “public service” in clause (1) do not apply for the purposes of Articles 112, 114 and 115.
