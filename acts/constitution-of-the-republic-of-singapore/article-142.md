@@ -67,7 +67,7 @@ Part: PART 11 FINANCIAL PROVISIONS
 
 (d) from 1 April 2016, the excess of the assets of Temasek Holdings (Private) Limited over its liabilities, less the following liabilities:
 
-(i) the total liabilities of the Government that is attributable to its borrowings under the Government Securities Act (Cap. 121A) and the Local Treasury Bills Act (Cap. 167); and
+(i) the total liabilities of the Government that is attributable to its borrowings under the Government Securities (Debt Market and Investment) Act 1992; and
 
 (ii) the total liabilities of the Government that is represented by any Government Fund (other than a Government Fund required by written law to be held, managed and administered separately from other Government funds) established by a public Act for special purposes and not already comprised in paragraph (i).
 

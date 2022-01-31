@@ -1,13 +1,14 @@
-# 110. Appointment, etc., of public officers
+# 110. Functions
 Part: PART 9 THE PUBLIC SERVICE
+Chapter: Chapter 2 — The Public Service Commission
 
-(1) Subject to the provisions of this Constitution, it shall be the duty of the Public Service Commission to appoint, confirm, emplace on the permanent or pensionable establishment, promote, transfer, dismiss and exercise disciplinary control over public officers.
+(1) Subject to the provisions of this Constitution, it shall be the duty of the Commission to appoint, confirm, emplace on the permanent or pensionable establishment, promote, transfer, dismiss and exercise disciplinary control over public officers (but not officers in the Singapore Judicial Service or the Singapore Legal Service).
 
-(2) The promotion of public officers shall be on the basis of official qualifications, experience and merit.
+(2) [Deleted by Act 32 of 2021]
 
-(3) No public officer shall be dismissed or reduced in rank under this Article without being given a reasonable opportunity of being heard.
+(3) [Deleted by Act 32 of 2021]
 
-(4) Subject to the provisions of Article 110D, no member of any of the services mentioned in Article 102(1)(b) to (d) shall be dismissed or reduced in rank by an authority subordinate to that which, at the time of the dismissal or reduction, has power to appoint a member of that service of equal rank.
+(4) [Deleted by Act 32 of 2021]
 
 (5) In clause (1) —
 

@@ -32,9 +32,11 @@ I, ...................................................................., being c
 
 I, ................................................................, being chosen and appointed as *Minister/Parliamentary Secretary of Singapore, do solemnly swear (or affirm) that I will at all times faithfully discharge my duties as *Minister/Parliamentary Secretary according to law, and to the best of my knowledge and ability, without fear or favour, affection or ill-will.
 
-5. Oath for the due execution of the Office of Chairman or other Member of the Public Service Commission
+5. Oath for due execution of Office of Chairman or other Member of Public Service Commission, or Appointed Member of Judicial Service Commission or Legal Service Commission
 
-I, ............................................................................................, having been appointed to be *Chairman/a Member of the Public Service Commission do solemnly swear (or affirm) that I will freely and without fear or favour, affection or ill-will, give my counsel and advice in connection with all matters that may be referred to the Public Service Commission and that I will not, directly or indirectly, reveal any such matters to any unauthorised person or otherwise than in the course of duty.
+I, ............................................................................................, having been appointed to be *the Chairman/a Member of the *Public Service Commission/Judicial Service Commission/Legal Service Commission do solemnly swear (or affirm) that I will freely and without fear or favour, affection or ill will, give my counsel and advice in connection with all matters that may be referred to the *Public Service Commission/Judicial Service Commission/Legal Service Commission and that I will not, directly or indirectly, reveal any such matters to any unauthorised person or otherwise than in the course of duty.
+
+*Delete where inapplicable.
 
 6. Oath of Office of Chief Justice, Supreme Court Judge, Judicial Commissioner or Senior Judge
 

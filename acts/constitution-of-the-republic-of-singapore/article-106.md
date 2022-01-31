@@ -1,7 +1,8 @@
 # 106. Disqualification for appointment to Commission
 Part: PART 9 THE PUBLIC SERVICE
+Chapter: Chapter 2 — The Public Service Commission
 
-(1) A person shall not be appointed to be a member of the Public Service Commission if he is, and shall cease to be a member if he becomes —
+(1) A person shall not be appointed to be a member of the Commission if he is, and shall cease to be a member if he becomes —
 
 (a) a public officer;
 

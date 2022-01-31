@@ -21,7 +21,7 @@ Part: PART 11 FINANCIAL PROVISIONS
 
 (c) [Deleted by Act 27 of 2008]
 
-(d) the External Loans Act 1968;
+(d) [Deleted by Act 32 of 2021]
 
 (e) the Financial Procedure Act 1966;
 

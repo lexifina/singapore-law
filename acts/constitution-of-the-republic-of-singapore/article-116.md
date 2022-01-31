@@ -1,5 +1,6 @@
 # 116. Regulations regarding public service
 Part: PART 9 THE PUBLIC SERVICE
+Chapter: Chapter 5 — Supplementary Provisions
 
 (1) Subject to the provisions of any written law for the time being in force in Singapore, the President may make regulations for all or any of the following matters:
 
