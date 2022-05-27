@@ -11,9 +11,11 @@ Part: PART 6 THE LEGISLATURE
 
 (d) having been nominated for election to Parliament or the office of President or having acted as election agent to a person so nominated, has failed to lodge any return of election expenses required by law within the time and in the manner so required;
 
-(e) has been convicted of an offence by a court of law in Singapore or Malaysia and sentenced to imprisonment for a term of not less than one year or to a fine of not less than $2,000 and has not received a free pardon:
+(e) has —
 
-. Provided that where the conviction is by a court of law in Malaysia, the person shall not be so disqualified unless the offence is also one which, had it been committed in Singapore, would have been punishable by a court of law in Singapore;
+(i) been convicted of an offence by a court in Singapore or elsewhere and sentenced to imprisonment for a term of not less than one year or to a fine of not less than $10,000 (or its equivalent in a foreign currency when sentenced); and
+
+(ii) not received a free pardon, except that where the conviction is by a foreign court, the offence must also be one which, had it been committed in Singapore, would have been punishable by a court in Singapore;
 
 (f) has voluntarily acquired the citizenship of, or exercised rights of citizenship in, a foreign country or has made a declaration of allegiance to a foreign country; or
 
@@ -21,4 +23,4 @@ Part: PART 6 THE LEGISLATURE
 
 (2) The disqualification of a person under clause (1)(d) or (e) may be removed by the President and shall, if not so removed, cease at the end of 5 years beginning from the date on which the return mentioned in clause (1)(d) was required to be lodged or, as the case may be, the date on which the person convicted as mentioned in clause (1)(e) was released from custody or the date on which the fine mentioned in clause (1)(e) was imposed on such person; and a person shall not be disqualified under clause (1)(f) by reason only of anything done by him before he became a citizen of Singapore.
 
-(3) In clause (1)(f), “foreign country” does not include any part of the Commonwealth or the Republic of Ireland.
+(3) [Deleted by Act 19 of 2022]
