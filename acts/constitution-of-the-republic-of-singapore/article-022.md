@@ -27,7 +27,7 @@ Notwithstanding any other provision of this Constitution, the President, acting 
 
 (j) the Chief of Defence Force;
 
-(k) the Chiefs of the Air Force, Army and Navy;
+(k) the Chiefs of the Air Force, Army, Navy, and Digital and Intelligence Service;
 
 (l) a member (other than an ex-officio member) of the Armed Forces Council established under the Singapore Armed Forces Act 1972;
 
