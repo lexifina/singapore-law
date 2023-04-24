@@ -37,7 +37,7 @@ Part: PART 6 THE LEGISLATURE
 
 (c) convicted of an offence by a court in Singapore or elsewhere and sentenced to imprisonment for a term of not less than one year or to a fine of not less than $10,000 (or its equivalent in a foreign currency when sentenced); or
 
-(d) convicted or is proven guilty of an act constituting any offence in connection with elections to Parliament, and it is open to the Member to appeal against the decision (either with the leave of the court or other authority or without such leave), the Member shall immediately cease to be entitled to sit or vote in Parliament or any committee thereof but, subject to clauses (6) and (7), he shall not vacate his seat until the end of a period of 180 days beginning with the date of the adjudication, declaration or conviction, as the case may be.
+(d) convicted or is proven guilty of an act constituting any offence in connection with elections to Parliament, and it is open to the Member to appeal against the decision (either with the permission of the court or other authority or without such permission), the Member shall immediately cease to be entitled to sit or vote in Parliament or any committee thereof but, subject to clauses (6) and (7), he shall not vacate his seat until the end of a period of 180 days beginning with the date of the adjudication, declaration or conviction, as the case may be.
 
 [24/2002]
 
@@ -49,7 +49,7 @@ Part: PART 6 THE LEGISLATURE
 
 (a) no further appeal is open to him; or
 
-(b) by reason of the expiration of any period for entering an appeal or notice thereof or the refusal of leave to appeal or for any other reason it ceases to be open for the Member to appeal, the Member shall then immediately vacate his seat even if the period of 180 days has not lapsed.
+(b) by reason of the expiration of any period for entering an appeal or notice thereof or the refusal of permission to appeal or for any other reason it ceases to be open for the Member to appeal, the Member shall then immediately vacate his seat even if the period of 180 days has not lapsed.
 
 [24/2002]
 
