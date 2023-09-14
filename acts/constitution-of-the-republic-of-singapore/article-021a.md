@@ -49,6 +49,8 @@ Part: PART 5 THE GOVERNMENT Chapter 1 — The President
 
 [28/2016]
 
-(6) This Article does not apply to the President’s discretion under this Constitution to withhold consent to a request for a dissolution of Parliament.
+(6) This Article does not apply to —
 
-[28/2016]
+(a) the President’s discretion under this Constitution to withhold consent to a request for a dissolution of Parliament; and
+
+(b) the President’s discretion under Article 22Q(1)(c).
