@@ -15,6 +15,8 @@ Part: PART 5A COUNCIL OF PRESIDENTIAL ADVISERS
 
 (i) the President’s discretion under Article 22J in relation to his personal staff and the use of the Civil List;
 
+(ia) the President’s discretion under Article 22Q(1)(c);
+
 (ii) appointing the Prime Minister in accordance with Article 25(1);
 
 (iii) declaring under Article 26(1)(b) that the office of Prime Minister is vacant;
