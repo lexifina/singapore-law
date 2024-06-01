@@ -19,4 +19,4 @@ Part: PART 4 FUNDAMENTAL LIBERTIES
 
 (a) in force before the commencement of this Constitution which authorises the arrest and detention of any person in the interests of public safety, peace and good order; or
 
-(b) relating to the misuse of drugs or intoxicating substances which authorises the arrest and detention of any person for the purpose of treatment and rehabilitation, by reason of such law being inconsistent with clauses (3) and (4), and, in particular, nothing in this Article shall affect the validity or operation of any such law before 10 March 1978.
+(b) relating to the misuse of drugs, psychoactive substances or intoxicating substances which authorises the arrest and detention of any person for the purpose of treatment and rehabilitation, by reason of such law being inconsistent with clauses (3) and (4), and, in particular, nothing in this Article shall affect the validity or operation of any such law before 10 March 1978.
