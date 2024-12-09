@@ -34,7 +34,9 @@ Chapter: Chapter 2 — The Public Service Commission
 
 (a) a Member of Parliament or a duly nominated candidate for election as such Member;
 
-(b) a member of any trade union or of any body or association affiliated to a trade union; or
+(b) a member of any trade union or of any body or association affiliated to a trade union;
+
+(ba) a member of any platform work association or of any body or association affiliated to a platform work association; or
 
 (c) the holder of any office in any political association.
 

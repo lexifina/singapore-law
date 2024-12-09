@@ -10,6 +10,8 @@ A person must not be appointed as a member under Article 111J(2)(c) if the perso
 
 (c) a Member of Parliament or a duly nominated candidate for election as such Member;
 
-(d) a member of any trade union or of any body or association affiliated to a trade union; or
+(d) a member of any trade union or of any body or association affiliated to a trade union;
+
+(da) a member of any platform work association or of any body or association affiliated to a platform work association; or
 
 (e) the holder of any office in any political association.
