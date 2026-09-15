@@ -35,6 +35,8 @@ Part: PART 1 PRELIMINARY
 
 “President” means the President of Singapore elected under this Constitution and includes any person for the time being exercising the functions of the office of President;
 
+“Presidential Council for Racial and Religious Harmony” means the Presidential Council for Racial and Religious Harmony established by the Maintenance of Racial Harmony Act 2025;
+
 “Presidential Elections Committee” means the Presidential Elections Committee constituted under Article 18;
 
 “Prime Minister” means the Prime Minister of Singapore appointed under this Constitution;
