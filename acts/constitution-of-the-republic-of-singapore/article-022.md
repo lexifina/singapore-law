@@ -9,7 +9,7 @@ Notwithstanding any other provision of this Constitution, the President, acting 
 
 (c) the Chairman and members of the Presidential Council for Minority Rights;
 
-(d) the chairman and members of the Presidential Council for Religious Harmony constituted under the Maintenance of Religious Harmony Act 1990;
+(d) the chairperson and members of the Presidential Council for Racial and Religious Harmony;
 
 (e) the chairman and members of an advisory board constituted for the purposes of Article 151;
 

@@ -19,7 +19,7 @@ Part: PART 5 THE GOVERNMENT Chapter 1 — The President
 
 (iii) whether to concur under Article 22G with the making of an inquiry or the carrying out of an investigation by the Director of the Corrupt Practices Investigation Bureau;
 
-(iv) whether to confirm under Article 22I a restraining order made under the Maintenance of Religious Harmony Act 1990;
+(iv) whether to confirm under Article 22I a restraining order made under the Maintenance of Racial Harmony Act 2025 or the Maintenance of Religious Harmony Act 1990, or a direction to extend such a restraining order;
 
 (v) whether to concur under Article 151(4) with the detention or further detention of a person; and
 
