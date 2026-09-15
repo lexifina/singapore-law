@@ -3,6 +3,7 @@
 
     python -X utf8 append.py --repo DIR --part 1 [--dry-run]    # four commits (first run)
     python -X utf8 append.py --repo DIR --part 2 [--dry-run]    # eight commits (second run, on top of part 1)
+    python -X utf8 append.py --repo DIR --notes [--source FILE] [--dry-run]  # notes.json (Article 5(2A))
 
 acts/constitution-of-the-republic-of-singapore/ holds the 2020 Revised Edition (in operation 31 December 2021). This
 script applies, from the Acts as passed that the repository already holds under acts-as-passed/ (the Government
@@ -543,6 +544,79 @@ def steps2(repo):
          'In-force-basis: Singapore Statutes Online version date'),
     ]
 
+SSO_ACT5 = 'https://sso.agc.gov.sg/Acts-Supp/5-1991/'
+SSO_CONS = 'https://sso.agc.gov.sg/Act/CONS1963?ValidDate=20260915'
+ACT5_COMMENCEMENT = ('Date of Commencement: 1st February 1991 Sections 7 and 16 Date of Commencement: 30th November '
+                     '1991 Sections 2, 4, 5, 6, 8 to 15 and 17 to 26')
+ACT5_S3 = ('(2A) Unless the President, acting in his discretion, otherwise directs the Speaker in writing, a Bill '
+           'seeking to amend this clause, Articles 17 to 22, 22A to 22O, 35, 65, 66, 69, 70, 93A, 94, 95, 105, 107, '
+           '110A, 110B, 151 or any provision in Part IV or XI shall not be passed by Parliament unless it has been '
+           'supported at a national referendum by not less than two-thirds of the total number of votes cast by the '
+           'electors registered under the Parliamentary Elections Act (Cap. 218).')
+
+
+def act5_page_text(saved=None):
+    """Act 5 of 1991 as published in Singapore Statutes Online (Acts Supplement), tags stripped. `saved` is a
+    copy of that page saved earlier (the site sometimes answers automated requests with an empty challenge page)."""
+    import html
+    import urllib.request
+    if saved:
+        return _clean(html.unescape(re.sub(r'<[^>]+>', ' ', Path(saved).read_text(encoding='utf-8'))))
+    req = urllib.request.Request(SSO_ACT5, headers={'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)',
+                                                 'Accept-Language': 'en'})
+    t = urllib.request.urlopen(req, timeout=90).read().decode('utf-8')
+    return _clean(html.unescape(re.sub(r'<[^>]+>', ' ', t)))
+
+
+def _clean(t):
+    t = re.sub(r'\s+', ' ', t.replace('\u201c', '"').replace('\u201d', '"'))
+    return re.sub(r' ([,.)])', r'\1', re.sub(r'\( ', '(', t))
+
+
+def notes(repo, dry_run, saved=None):
+    """Writes notes.json: Article 5(2A), inserted by section 3 of Act 5 of 1991, never brought into operation.
+    Checks, against Singapore Statutes Online, the section 3 wording and the Act's commencement notes (which list
+    every section but 1 and 3), and that the held current text of Article 5 has no clause (2A)."""
+    import json
+    t = act5_page_text(saved)
+    checks = [ACT5_COMMENCEMENT in t, ACT5_S3 in t,
+              '(2A)' not in (repo / C / 'article-005.md').read_text(encoding='utf-8')]
+    print(f'{sum(checks)}/{len(checks)} match')
+    if not all(checks):
+        sys.exit('source check failed')
+    data = {'status': [{
+        'provision': 'Article 5(2A)', 'state': 'not-in-force',
+        'by': 'Constitution of the Republic of Singapore (Amendment) Act 1991 (No. 5 of 1991), section 3',
+        'date': '1991-01-18', 'source': SSO_ACT5,
+        'text': ACT5_S3,
+        'basis': ('Act 5 of 1991 s. 1(2) lets different provisions commence on different dates; its commencement '
+                  'notes name sections 7 and 16 (1 February 1991) and sections 2, 4, 5, 6, 8 to 15 and 17 to 26 '
+                  '(30 November 1991), not section 3; the consolidation in force from 15 September 2026 '
+                  f'({SSO_CONS}) prints Article 5 without a clause (2A). Date is the date of assent.')}],
+        'notes': [{'provision': 'Article 5(2A)', 'note': ACT5_COMMENCEMENT, 'source': SSO_ACT5}]}
+    (repo / C / 'notes.json').write_bytes((json.dumps(data, ensure_ascii=False, indent=2) + '\n').encode('utf-8'))
+    readme = repo / C / 'README.md'
+    line = ('- `notes.json`: status notes; Article 5(2A) (inserted by section 3 of Act 5 of 1991) has never been '
+            'brought into operation (Singapore Statutes Online).\n')
+    old = readme.read_text(encoding='utf-8') if readme.exists() else (
+        '# Constitution of the Republic of Singapore: notes\n\n')
+    if line not in old:
+        readme.write_bytes((old + line).encode('utf-8'))
+    if dry_run:
+        return
+    git(repo, 'add', f'{C}/notes.json', f'{C}/README.md', 'tools/constitution/append.py')
+    msg = ('Constitution of the Republic of Singapore: status note, Article 5(2A) not in operation\n\n'
+           'Section 3 of the Constitution of the Republic of Singapore (Amendment) Act 1991 (Act 5 of 1991) inserted '
+           'Article 5(2A); the Act\'s commencement notes leave section 3 out and the current consolidation has no '
+           'clause (2A).\n\nKind: documentation\nIn-force: 2026-09-15\n'
+           f'Source: {SSO_ACT5}\nSource: {SSO_CONS}\n')
+    env = dict(os.environ, GIT_AUTHOR_NAME='Singapore Statutes Online', GIT_AUTHOR_EMAIL='sso@agc.gov.sg.invalid',
+               GIT_AUTHOR_DATE='2026-09-15T12:00:00+08:00',
+               GIT_COMMITTER_DATE=datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%S+00:00'))
+    git(repo, '-c', 'user.name=Lexifina', '-c', 'user.email=singapore-law@lexifina.com', 'commit', '-q', '-m', msg,
+        env=env)
+    print(git(repo, 'rev-parse', 'HEAD'))
+
 
 def git(repo, *a, env=None):
     return subprocess.run(['git', '-C', str(repo), *a], check=True, capture_output=True, text=True,
@@ -554,7 +628,11 @@ def main():
     ap.add_argument('--repo', required=True, type=Path)
     ap.add_argument('--part', type=int, choices=(1, 2), default=2)
     ap.add_argument('--dry-run', action='store_true')
+    ap.add_argument('--notes', action='store_true', help='write notes.json (status notes) instead of amendments')
+    ap.add_argument('--source', help='with --notes: a saved copy of the Act 5 of 1991 page instead of fetching it')
     a = ap.parse_args()
+    if a.notes:
+        return notes(a.repo, a.dry_run, a.source)
     if a.part == 1 and 'Institution of marriage' in (a.repo / C / 'article-156.md').read_text(encoding='utf-8'):
         sys.exit('main already holds Article 156 (2022)')
     if a.part == 2 and (a.repo / C / 'article-111b.md').exists():

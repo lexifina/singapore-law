@@ -1,0 +1,20 @@
+{
+  "status": [
+    {
+      "provision": "Article 5(2A)",
+      "state": "not-in-force",
+      "by": "Constitution of the Republic of Singapore (Amendment) Act 1991 (No. 5 of 1991), section 3",
+      "date": "1991-01-18",
+      "source": "https://sso.agc.gov.sg/Acts-Supp/5-1991/",
+      "text": "(2A) Unless the President, acting in his discretion, otherwise directs the Speaker in writing, a Bill seeking to amend this clause, Articles 17 to 22, 22A to 22O, 35, 65, 66, 69, 70, 93A, 94, 95, 105, 107, 110A, 110B, 151 or any provision in Part IV or XI shall not be passed by Parliament unless it has been supported at a national referendum by not less than two-thirds of the total number of votes cast by the electors registered under the Parliamentary Elections Act (Cap. 218).",
+      "basis": "Act 5 of 1991 s. 1(2) lets different provisions commence on different dates; its commencement notes name sections 7 and 16 (1 February 1991) and sections 2, 4, 5, 6, 8 to 15 and 17 to 26 (30 November 1991), not section 3; the consolidation in force from 15 September 2026 (https://sso.agc.gov.sg/Act/CONS1963?ValidDate=20260915) prints Article 5 without a clause (2A). Date is the date of assent."
+    }
+  ],
+  "notes": [
+    {
+      "provision": "Article 5(2A)",
+      "note": "Date of Commencement: 1st February 1991 Sections 7 and 16 Date of Commencement: 30th November 1991 Sections 2, 4, 5, 6, 8 to 15 and 17 to 26",
+      "source": "https://sso.agc.gov.sg/Acts-Supp/5-1991/"
+    }
+  ]
+}
